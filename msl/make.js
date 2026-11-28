@@ -35,7 +35,8 @@ function pickTopics(n) {
   const h = readHist();
   const last = {};
   h.forEach((x, i) => { last[x.topic] = i; });
-  const order = FACTS.topics.slice().sort((a, b) => (last[a.id] ?? -1) - (last[b.id] ?? -1));
+  // 28 Nov data: Shorts with weak results (views after 1-2 days: language 8, foundation 7, family 8) wait at the end.
+  const order = FACTS.topics.slice().sort((a, b) => (a.weak ? 1 : 0) - (b.weak ? 1 : 0) || (last[a.id] ?? -1) - (last[b.id] ?? -1));
   if (want) { const t = FACTS.topics.find(x => x.id === want); if (t) order.unshift(t); }
   return order.slice(0, n).map(t => ({ ...t, used: h.filter(x => x.topic === t.id).map(x => x.title) }));
 }
@@ -60,7 +61,7 @@ Card kinds: "title" (first card), "step" (numbered points, with "n": 1,2,3...), 
 Tone: friendly, clear, honest. No guarantees ("100% visa" etc.), no fees or numbers that are not in the facts, no politics.
 
 Return ONLY JSON:
-{"title": "English YouTube title under 70 characters with 1 emoji (e.g. 🇲🇾), searchable — most viewers are from Pakistan and India, so use words they search (e.g. 'from Pakistan', 'Pakistani students', '2026') when natural; vary the format (question, number, common mistake) and make it different from the channel's recent titles${recent()}", "summary": "2 English sentences for the description", "tags": [8 to 12 English search tags], "hashtags": [3 hashtags like "#StudyInMalaysia"], "scenes": [cards in order]}`;
+{"title": "English YouTube title under 70 characters with 1 emoji (e.g. 🇲🇾), searchable — most viewers are from Pakistan and India, so START the title with the exact phrase people type in YouTube search (e.g. 'Malaysia Student Visa', 'Study in Malaysia', 'Malaysia Student Pass', 'Malaysia University Fees'), then add the benefit or warning and 'from Pakistan' / 'Pakistani Students' / '2026' when natural (the channel's best titles: 'Student Pass Renewal in Malaysia: Do Not Be Late!', 'Malaysia Student Visa Fee Hidden Truths Explained', 'Malaysia Student Visa Documents Checklist 2026'); do NOT write it as a question (question titles got the fewest views); make it different from the channel's recent titles${recent()}", "summary": "2 English sentences for the description", "tags": [8 to 12 English search tags], "hashtags": [3 hashtags like "#StudyInMalaysia"], "scenes": [cards in order]}`;
 }
 
 function validate(t, s) {

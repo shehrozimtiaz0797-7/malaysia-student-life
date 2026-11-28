@@ -1,7 +1,76 @@
 {
-  "checked": "2026-11-24",
+  "checked": "2026-11-28",
   "note": "Only these facts may be used in videos. Each topic lists its sources. Re-check monthly.",
   "topics": [
+    {
+      "id": "visa_time",
+      "name": "How long the Malaysia student visa (eVAL) takes and how to track it",
+      "facts": [
+        "EMGS says the Visa Approval Letter (VAL) application takes about 14 working days from the day it receives the complete documents and payment from the university.",
+        "The final approval is decided by the Immigration Department, so it can sometimes take longer than 14 working days.",
+        "You can track your application online with the EMGS application tracker on visa.educationmalaysia.gov.my.",
+        "If the tracker shows 5%, EMGS has not received the application payment yet: ask your university to pay it.",
+        "After you arrive, the student pass sticker in your passport takes about another 14 working days.",
+        "EMGS does not charge any fee to speed up an application; anyone asking money for faster processing is a scam."
+      ],
+      "sources": [
+        "https://hub.emgs.com.my/?p=33300",
+        "https://hub.emgs.com.my/members/ngoc-mai/",
+        "https://hub.emgs.com.my/members/emgsconnected",
+        "https://hub.emgs.com.my/activity/p/377029/"
+      ]
+    },
+    {
+      "id": "english_ielts",
+      "name": "English requirement: do you need IELTS to study in Malaysia?",
+      "facts": [
+        "Most Malaysian universities ask international students for proof of English, such as IELTS, TOEFL, PTE or MUET.",
+        "The score depends on the university and the course: foundation and diploma courses usually ask less (about IELTS 4.0 to 5.5).",
+        "Degree courses often ask for about IELTS 5.0 to 6.5, and some courses ask more.",
+        "Some private universities give a conditional offer if your score is low; you then finish an English programme in Malaysia before your degree starts.",
+        "Students whose earlier studies were taught in English may get an exemption at some universities, so ask your university.",
+        "Always check the exact score on your own university's official page."
+      ],
+      "sources": [
+        "https://ielts.idp.com/prepare/article-ielts-score-requirement-study-in-malaysia",
+        "https://www.pearsonpte.com/articles/study-in-malaysia-with-pte-academic.html",
+        "https://apu.edu.my/node/265",
+        "https://ic.umt.edu.my/wp-content/uploads/2026/02/English-Requirement-Undergraduate.pdf"
+      ]
+    },
+    {
+      "id": "rejection_reasons",
+      "name": "Why Malaysia student visas get rejected (and how to avoid it)",
+      "facts": [
+        "A common reason for rejection is incomplete or wrong documents.",
+        "Not meeting the academic or English requirement of the course can also lead to rejection.",
+        "Financial proof that cannot be verified is another common reason.",
+        "Past visa problems and fake documents are serious reasons for rejection.",
+        "If you do not do the medical check within the time EMGS gives after arrival, your student pass application can be closed.",
+        "The student pass processing fee is not refunded, so check every document carefully before your university submits it."
+      ],
+      "sources": [
+        "https://leapscholar.com/questions/why-do-malaysia-student-visa-applications-commonly-get-rejected",
+        "https://www.easyuni.com/advice/malaysia-student-visa-rejection-3429/",
+        "https://umki.umk.edu.my/en/faq.cfm"
+      ]
+    },
+    {
+      "id": "tuition_fees",
+      "name": "University fees in Malaysia: public vs private",
+      "facts": [
+        "Public universities in Malaysia are usually much cheaper than private universities and foreign branch campuses.",
+        "Guides for 2026 put public university tuition for international students at roughly RM 10,000 to RM 30,000 a year.",
+        "Private universities and branch campuses such as Monash, Nottingham and Heriot-Watt charge about RM 30,000 to RM 90,000 a year.",
+        "The fee depends a lot on the subject: medicine and engineering usually cost more than business or arts.",
+        "Fees change every year, so always check the official fee page of the university before you apply."
+      ],
+      "sources": [
+        "https://www.study-abroad.org/blog/my-costs-guide/",
+        "https://edvoy.com/articles/affordable-universities-in-malaysia-international-students/",
+        "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/how-apply-study-malaysia"
+      ]
+    },
     {
       "id": "visa_steps",
       "name": "Malaysia student visa: the 5 steps",
@@ -221,7 +290,8 @@
         "https://www.hw.ac.uk/malaysia/study/foundation/science.htm",
         "https://studymalaysia.com/education/pre-university-programmes-studies/picking-a-pre-u-programme",
         "https://www.e2studysolution.com/?p=21176"
-      ]
+      ],
+      "weak": true
     },
     {
       "id": "muslim_friendly",
@@ -256,7 +326,8 @@
         "https://www.imi.gov.my/index.php/en/main-services/pass/long-term-social-visit-pass/student-pass/",
         "https://www.ucsiuniversity.edu.my/sites/default/files/form_io-vpu-07-01_dependent_pass_application_checklist_immigration_department.pdf",
         "https://aasd.um.edu.my/visa/visa%20form/2023.08.02%20-%20NEW%20OF%20DEPENDENT%20PASS%20APPLICATION%20FORM.pdf"
-      ]
+      ],
+      "weak": true
     },
     {
       "id": "insurance",
@@ -292,7 +363,8 @@
         "https://educationmalaysia.gov.my/malaysia-at-a-glance/",
         "https://discover.educationmalaysia.gov.my/?p=556",
         "https://www.uow.edu.my/blog/study-in-malaysia/"
-      ]
+      ],
+      "weak": true
     },
     {
       "id": "full_time_only",
@@ -305,7 +377,8 @@
       "sources": [
         "https://educationmalaysia.gov.my/get-in-touch/faq",
         "https://educationmalaysia.gov.my/jobs-and-careers/"
-      ]
+      ],
+      "weak": true
     },
     {
       "id": "uni_types",

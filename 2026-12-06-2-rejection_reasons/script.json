@@ -1,0 +1,60 @@
+{
+  "title": "Malaysia Student Visa Rejection Warnings for Pakistani Students 🇲🇾",
+  "summary": "Understand the main reasons why Malaysia student visa applications get rejected and learn how to prevent these issues. Always verify your documents and complete every requirement on time to keep your application safe.",
+  "tags": [
+    "Malaysia Student Visa",
+    "Study in Malaysia",
+    "Malaysia Visa Rejection",
+    "Malaysia Student Pass",
+    "EMGS Medical Check",
+    "Pakistani Students in Malaysia",
+    "Malaysia Visa Rules",
+    "Study Abroad Malaysia",
+    "Malaysia Visa Guide"
+  ],
+  "hashtags": [
+    "#MalaysiaStudentVisa",
+    "#StudyInMalaysia",
+    "#EMGS"
+  ],
+  "scenes": [
+    {
+      "kind": "title",
+      "title": "AVOID VISA REJECTION",
+      "badge": "CRITICAL VISA TIPS",
+      "urdu": "ملائیشیا کا سٹوڈنٹ ویزا کن وجوہات پر ریجیکٹ ہوتا ہے اور اس سے کیسے بچا جائے؟",
+      "caption": "Malaysia student visa kin wajohat par reject hota hai aur is se kaise bacha jaye?"
+    },
+    {
+      "kind": "step",
+      "n": 1,
+      "title": "DOCUMENTS AND GRADES",
+      "detail": "Incomplete documents ya English aur academic requirements poori na hona rejection deta hai.",
+      "urdu": "ادھورے ڈاکومنٹس یا کورس کی اکیڈمک اور انگلش ضروریات پوری نہ ہونا ریجیکشن کی عام وجوہات ہیں۔",
+      "caption": "Incomplete documents ya course ki academic aur English requirements poori na hona rejection ki aam wajohat hain."
+    },
+    {
+      "kind": "step",
+      "n": 2,
+      "title": "FINANCES AND HISTORY",
+      "detail": "Unverified financial proof, fake documents aur purane visa maslay rejection ki barri waja hain.",
+      "urdu": "غیر تصدیق شدہ مالی ثبوت، پرانے ویزا مسائل اور جعلی کاغذات ویزا ریجیکشن کی سنجیدہ وجوہات ہیں۔",
+      "caption": "Unverified financial proof, purane visa maslay aur fake documents visa rejection ki sanjeeda wajohat hain."
+    },
+    {
+      "kind": "step",
+      "n": 3,
+      "title": "EMGS MEDICAL CHECK",
+      "detail": "Arrival ke baad EMGS ke waqt mein medical na karwaya to pass close ho sakta hai.",
+      "urdu": "پہنچنے کے بعد دیئے گئے وقت میں میڈیکل چیک نہ کروایا تو سٹوڈنٹ پاس ایپلی کیشن بند ہو سکتی ہے۔",
+      "caption": "Arrival ke baad EMGS ke waqt mein medical na karwaya to application close ho sakti hai."
+    },
+    {
+      "kind": "warn",
+      "title": "FEES NOT REFUNDED",
+      "detail": "Student pass processing fee wapis nahi milti, submission se pehle sab check karein.",
+      "urdu": "سٹوڈنٹ پاس پروسیسنگ فیس واپس نہیں ملتی، اس لیے یونیورسٹی کے جمع کروانے سے پہلے ہر ڈاکومنٹ چیک کریں۔",
+      "caption": "Student pass fee wapis nahi milti, is liye submission se pehle har document achi tarah check karein."
+    }
+  ]
+}

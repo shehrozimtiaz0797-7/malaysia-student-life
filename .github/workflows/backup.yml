@@ -1,0 +1,29 @@
+name: Backup start (GitHub mode)
+
+# Backup of the Claude scheduled task "Backup start: Malaysia Shorts" (11 Dec 2026).
+# GitHub's own cron for daily.yml is sometimes skipped, so this starts it once more in the evening.
+# daily.yml itself stops early when today's 3 Shorts are already done, so this never makes extra videos.
+# Only active when the repo VARIABLE RUN_ON_GITHUB is "true" (while Claude does this job, leave it unset).
+on:
+  schedule:
+    - cron: "47 9 * * *"    # 17:47 MY
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  kick:
+    if: github.event_name == 'workflow_dispatch' || vars.RUN_ON_GITHUB == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start daily.yml if it is not already running
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          busy=$(gh run list --workflow daily.yml --limit 5 --json status -q '[.[] | select(.status=="queued" or .status=="in_progress")] | length')
+          if [ "$busy" != "0" ]; then echo "daily.yml is already running"; exit 0; fi
+          gh workflow run daily.yml -f count=3 -f upload=true -f topic=""
+          echo "daily.yml started (it skips by itself if today's 3 Shorts are done)"

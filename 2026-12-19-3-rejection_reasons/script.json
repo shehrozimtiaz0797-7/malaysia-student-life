@@ -1,0 +1,67 @@
+{
+  "title": "Malaysia Student Visa Refusal Reasons: Pakistani Students 🇲🇾",
+  "summary": "Understand the main reasons why Malaysia student visa applications can get rejected and how to avoid them. Make sure to verify all requirements and documents before your university submits them.",
+  "tags": [
+    "Malaysia Student Visa",
+    "Malaysia Student Visa Rejection",
+    "Study in Malaysia",
+    "Malaysia Student Pass",
+    "Pakistani Students in Malaysia",
+    "EMGS Malaysia",
+    "Malaysia Visa Requirements",
+    "Study Abroad Pakistan"
+  ],
+  "hashtags": [
+    "#StudyInMalaysia",
+    "#MalaysiaStudentVisa",
+    "#PakistaniStudents"
+  ],
+  "scenes": [
+    {
+      "kind": "title",
+      "title": "VISA REJECTION",
+      "badge": "AVOID REJECTION",
+      "urdu": "ملائیشیا کا اسٹوڈنٹ ویزا کن وجوہات پر ریجیکٹ ہوتا ہے؟ یہ اہم باتیں ضرور نوٹ کریں۔",
+      "caption": "Malaysia ka student visa kin wajuhaat par reject hota hai? Ye zaroor note karein."
+    },
+    {
+      "kind": "step",
+      "n": 1,
+      "title": "DOCUMENT ERRORS",
+      "detail": "Incomplete ya ghalat documents visa rejection ki ahem wajah hain.",
+      "urdu": "نامکمل یا غلط دستاویزات جمع کروانا ویزا ریجیکشن کی سب سے عام وجہ ہے۔",
+      "caption": "Na-mukammal ya ghalat documents jama karwana visa rejection ki aam wajah hai."
+    },
+    {
+      "kind": "step",
+      "n": 2,
+      "title": "COURSE CRITERIA",
+      "detail": "Academic ya English requirements poori na hone par application reject hoti hai.",
+      "urdu": "کورس کی اکیڈمک یا انگلش ضروریات پوری نہ ہونے پر بھی درخواست مسترد ہو سکتی ہے۔",
+      "caption": "Course ki academic ya English requirement poori na hone par rejection ho sakti hai."
+    },
+    {
+      "kind": "step",
+      "n": 3,
+      "title": "FINANCIAL PROOF",
+      "detail": "Unverified financial proof aur fake documents se sakht rejection milti hai.",
+      "urdu": "مالی ثبوت جس کی تصدیق نہ ہو سکے، اور جعلی دستاویزات ریجیکشن کا باعث بنتے ہیں۔",
+      "caption": "Unverified financial proof aur fake documents visa rejection ki bari wajah hain."
+    },
+    {
+      "kind": "step",
+      "n": 4,
+      "title": "MEDICAL CHECK",
+      "detail": "EMGS ke time frame mein medical na karwane par application band ho sakti hai.",
+      "urdu": "ملائیشیا پہنچ کر اگر EMGS کے مقررہ وقت میں میڈیکل نہ کروائیں تو فائل بند ہو سکتی ہے۔",
+      "caption": "Pohanch kar EMGS ke diye waqt mein medical na karwayen to application band ho sakti hai."
+    },
+    {
+      "kind": "warn",
+      "title": "FEE NON REFUNDABLE",
+      "detail": "Processing fee non refundable hai, is liye documents pehle check karein.",
+      "urdu": "اسٹوڈنٹ پاس پروسیسنگ فیس واپس نہیں ملتی، اس لیے یونیورسٹی جمع کروانے سے پہلے سب چیک کریں۔",
+      "caption": "Student pass processing fee refund nahi hoti, submission se pehle sab theek se check karein."
+    }
+  ]
+}
